@@ -1,0 +1,20 @@
+languageCode = "en"
+languageName = "English"
+weight       = 1
+title        = "bluebear"
+
+[params]
+  displayName = "English"
+  isoCode     = "en"
+  rtl         = false
+  dateFormat  = "2 January 2006"
+  description = "Thoughtful software, built with care."
+
+[params.author]
+  name     = "bluebear"
+  image    = "img/avatar.png"
+  headline = "Thoughtful software, built with care."
+  bio      = "A small craft software shop focused on well-designed, purposeful tools."
+  links    = [
+    { github = "https://github.com/bluebearworks" },
+  ]

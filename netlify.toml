@@ -1,0 +1,14 @@
+[build]
+  publish = "public"
+  command = "hugo mod get -u && hugo --gc --minify"
+
+[build.environment]
+  HUGO_VERSION = "0.147.2"
+  HUGO_ENV     = "production"
+  GO_VERSION   = "1.22"
+
+[context.deploy-preview]
+  command = "hugo mod get -u && hugo --gc --minify --buildDrafts --buildFuture"
+
+[context.branch-deploy]
+  command = "hugo mod get -u && hugo --gc --minify"

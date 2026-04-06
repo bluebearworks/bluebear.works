@@ -1,0 +1,47 @@
+colorScheme           = "ocean"
+defaultAppearance     = "dark"
+autoSwitchAppearance  = true
+
+enableSearch          = true
+enableCodeCopy        = true
+mainSections          = ["blog", "projects"]
+
+disableImageOptimization = false
+
+[header]
+  layout = "fixed"
+
+[footer]
+  showMenu               = false
+  showCopyright          = true
+  showThemeAttribution   = true
+  showAppearanceSwitcher = true
+  showScrollToTop        = true
+
+[homepage]
+  layout           = "profile"
+  showRecent       = true
+  showRecentItems  = 3
+  showMoreLink     = true
+  showMoreLinkDest = "blog"
+  cardView         = true
+
+[article]
+  showDate            = true
+  showAuthor          = true
+  showHero            = true
+  heroStyle           = "basic"
+  showBreadcrumbs     = true
+  showReadingTime     = true
+  showTableOfContents = true
+  showTaxonomies      = true
+  showPagination      = true
+  sharingLinks        = []
+
+[list]
+  showHero        = false
+  showBreadcrumbs = true
+  showSummary     = true
+  showCards       = true
+  cardView        = true
+  groupByYear     = false
